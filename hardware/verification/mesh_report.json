@@ -1,0 +1,979 @@
+{
+  "status": "PASS",
+  "validation_date": "2026-12-27",
+  "method": "Recomputed from the unchanged published STL bytes; volume compared with the recorded CAD-derived mesh volume.",
+  "native_cad_recomputed": false,
+  "a1_nominal_bed_mm": [
+    256,
+    256,
+    256
+  ],
+  "unit": "mm",
+  "scale": 1,
+  "files_checked": 32,
+  "results": [
+    {
+      "path": "stl/01_base/01_바닥판.stl",
+      "triangles": 37816,
+      "connected_shells": 1,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "winding_errors": 0,
+      "degenerate_triangles": 0,
+      "volume_mm3": 171850.06876463443,
+      "volume_relative_error": 0.0,
+      "bounds_mm": [
+        [
+          3.0,
+          41.5,
+          0.0
+        ],
+        [
+          253.0,
+          214.5,
+          4.0
+        ]
+      ],
+      "size_mm": [
+        250.0,
+        173.0,
+        4.0
+      ],
+      "sha256": "220fe23ac23c8414e366f1deeedfddf989d66d6bc68a7e7831d8c837358dac87",
+      "pass": true
+    },
+    {
+      "path": "stl/04_front_support/01_전면분말지지대.stl",
+      "triangles": 97032,
+      "connected_shells": 1,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "winding_errors": 0,
+      "degenerate_triangles": 0,
+      "volume_mm3": 165252.3672839191,
+      "volume_relative_error": 0.0,
+      "bounds_mm": [
+        [
+          3.0,
+          40.5,
+          0.0
+        ],
+        [
+          253.0,
+          215.5,
+          66.0
+        ]
+      ],
+      "size_mm": [
+        250.0,
+        175.0,
+        66.0
+      ],
+      "sha256": "6f97789087ac6b3f4a21bccb87901a4cd80873b7d351606796dc932552d7c146",
+      "pass": true
+    },
+    {
+      "path": "stl/05_motor_support/01_후면모터지지대.stl",
+      "triangles": 40366,
+      "connected_shells": 1,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "winding_errors": 0,
+      "degenerate_triangles": 0,
+      "volume_mm3": 52879.14653728026,
+      "volume_relative_error": 0.0,
+      "bounds_mm": [
+        [
+          3.0,
+          52.57499694824219,
+          0.0
+        ],
+        [
+          253.0,
+          203.4250030517578,
+          19.0
+        ]
+      ],
+      "size_mm": [
+        250.0,
+        150.85000610351562,
+        19.0
+      ],
+      "sha256": "14f754c99ba38e9db763547550fe72931de77f692c6faa124bab083842803bf6",
+      "pass": true
+    },
+    {
+      "path": "stl/06_chute/01_분말슈트.stl",
+      "triangles": 11576,
+      "connected_shells": 1,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "winding_errors": 0,
+      "degenerate_triangles": 0,
+      "volume_mm3": 113336.27753354788,
+      "volume_relative_error": 0.0,
+      "bounds_mm": [
+        [
+          16.800003051757812,
+          90.19999694824219,
+          0.0
+        ],
+        [
+          239.1999969482422,
+          165.8000030517578,
+          103.0
+        ]
+      ],
+      "size_mm": [
+        222.39999389648438,
+        75.60000610351562,
+        103.0
+      ],
+      "sha256": "b99a009586029c77cd46daee806cf26f3e3edf44bf3b8ff921ed7d5ad3570f2e",
+      "pass": true
+    },
+    {
+      "path": "stl/08_motor_brackets/01_모터고정판.stl",
+      "triangles": 51924,
+      "connected_shells": 1,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "winding_errors": 0,
+      "degenerate_triangles": 0,
+      "volume_mm3": 31006.525258025024,
+      "volume_relative_error": 0.0,
+      "bounds_mm": [
+        [
+          8.0,
+          8.0,
+          0.0
+        ],
+        [
+          68.0,
+          91.0,
+          55.149993896484375
+        ]
+      ],
+      "size_mm": [
+        60.0,
+        83.0,
+        55.149993896484375
+      ],
+      "sha256": "f5c30c546096261082eb392eff401a72f0631859ac3ae66705358af99e463d45",
+      "pass": true
+    },
+    {
+      "path": "stl/08_motor_brackets/02_모터고정판.stl",
+      "triangles": 51924,
+      "connected_shells": 1,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "winding_errors": 0,
+      "degenerate_triangles": 0,
+      "volume_mm3": 31006.525284625124,
+      "volume_relative_error": 0.0,
+      "bounds_mm": [
+        [
+          76.0,
+          8.0,
+          0.0
+        ],
+        [
+          136.0,
+          91.0,
+          55.149993896484375
+        ]
+      ],
+      "size_mm": [
+        60.0,
+        83.0,
+        55.149993896484375
+      ],
+      "sha256": "31e9ff0bb4dbe608f6602ea2f96dce0c8eb36ec2ada97fa4718ad58fe98a9d95",
+      "pass": true
+    },
+    {
+      "path": "stl/08_motor_brackets/03_모터고정판.stl",
+      "triangles": 51924,
+      "connected_shells": 1,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "winding_errors": 0,
+      "degenerate_triangles": 0,
+      "volume_mm3": 31006.525239673258,
+      "volume_relative_error": 0.0,
+      "bounds_mm": [
+        [
+          8.0,
+          99.0,
+          0.0
+        ],
+        [
+          68.0,
+          182.0,
+          55.149993896484375
+        ]
+      ],
+      "size_mm": [
+        60.0,
+        83.0,
+        55.149993896484375
+      ],
+      "sha256": "ff9a63fdebbde855bc48181fb9d4aadc7c89e7657bd95f91945c83bb761e2bd7",
+      "pass": true
+    },
+    {
+      "path": "stl/08_motor_brackets/04_모터고정판.stl",
+      "triangles": 51924,
+      "connected_shells": 1,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "winding_errors": 0,
+      "degenerate_triangles": 0,
+      "volume_mm3": 31006.52527936024,
+      "volume_relative_error": 0.0,
+      "bounds_mm": [
+        [
+          76.0,
+          99.0,
+          0.0
+        ],
+        [
+          136.0,
+          182.0,
+          55.149993896484375
+        ]
+      ],
+      "size_mm": [
+        60.0,
+        83.0,
+        55.149993896484375
+      ],
+      "sha256": "266d3b024232cccf77efd5175e2b1c58e422f6397e960a52c2e4c03730ae9197",
+      "pass": true
+    },
+    {
+      "path": "stl/09_augers_and_small_parts/01_P02_오거.stl",
+      "triangles": 214594,
+      "connected_shells": 1,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "winding_errors": 0,
+      "degenerate_triangles": 0,
+      "volume_mm3": 13279.07813201707,
+      "volume_relative_error": 0.0,
+      "bounds_mm": [
+        [
+          70.0,
+          124.0,
+          0.0
+        ],
+        [
+          91.22976684570312,
+          145.22802734375,
+          80.0
+        ]
+      ],
+      "size_mm": [
+        21.229766845703125,
+        21.22802734375,
+        80.0
+      ],
+      "sha256": "341682bbf0ea2fbe287e38793a1fc58044184530694ae4a30c9461e48d1cf3ea",
+      "pass": true
+    },
+    {
+      "path": "stl/09_augers_and_small_parts/02_P02_오거.stl",
+      "triangles": 214594,
+      "connected_shells": 1,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "winding_errors": 0,
+      "degenerate_triangles": 0,
+      "volume_mm3": 13279.077848693903,
+      "volume_relative_error": 0.0,
+      "bounds_mm": [
+        [
+          128.45953369140625,
+          124.0,
+          0.0
+        ],
+        [
+          149.68930053710938,
+          145.22802734375,
+          80.0
+        ]
+      ],
+      "size_mm": [
+        21.229766845703125,
+        21.22802734375,
+        80.0
+      ],
+      "sha256": "a005294d1bc0182d4737284444e0065c61983f32a56a625eeb8238a317298115",
+      "pass": true
+    },
+    {
+      "path": "stl/09_augers_and_small_parts/03_P02_오거.stl",
+      "triangles": 214594,
+      "connected_shells": 1,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "winding_errors": 0,
+      "degenerate_triangles": 0,
+      "volume_mm3": 13279.07775058355,
+      "volume_relative_error": 0.0,
+      "bounds_mm": [
+        [
+          157.68930053710938,
+          124.0,
+          0.0
+        ],
+        [
+          178.9190673828125,
+          145.22802734375,
+          80.0
+        ]
+      ],
+      "size_mm": [
+        21.229766845703125,
+        21.22802734375,
+        80.0
+      ],
+      "sha256": "94b33a2dd58ac27748bd1b9f70ae8ff4212d99f0d325c5bcf115d8ab898d3604",
+      "pass": true
+    },
+    {
+      "path": "stl/09_augers_and_small_parts/04_P02_오거.stl",
+      "triangles": 214594,
+      "connected_shells": 1,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "winding_errors": 0,
+      "degenerate_triangles": 0,
+      "volume_mm3": 13279.078132017048,
+      "volume_relative_error": 0.0,
+      "bounds_mm": [
+        [
+          99.22976684570312,
+          124.0,
+          0.0
+        ],
+        [
+          120.45953369140625,
+          145.22802734375,
+          80.0
+        ]
+      ],
+      "size_mm": [
+        21.229766845703125,
+        21.22802734375,
+        80.0
+      ],
+      "sha256": "cb1f77340b16f246ebe82662cfce2b085bd26ca4f465686d8368b8f563bed28a",
+      "pass": true
+    },
+    {
+      "path": "stl/09_augers_and_small_parts/05_P03_후방축커버.stl",
+      "triangles": 9248,
+      "connected_shells": 1,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "winding_errors": 0,
+      "degenerate_triangles": 0,
+      "volume_mm3": 2369.4334510423955,
+      "volume_relative_error": 0.0,
+      "bounds_mm": [
+        [
+          87.99966430664062,
+          77.0,
+          0.0
+        ],
+        [
+          119.99949645996094,
+          116.0,
+          5.0
+        ]
+      ],
+      "size_mm": [
+        31.999832153320312,
+        39.0,
+        5.0
+      ],
+      "sha256": "f1374af9fbec8c0cc02b2e4744ca8944ee3c5020d7e8c90d13e5d9ca0e3cf693",
+      "pass": true
+    },
+    {
+      "path": "stl/09_augers_and_small_parts/06_P03_후방축커버.stl",
+      "triangles": 9248,
+      "connected_shells": 1,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "winding_errors": 0,
+      "degenerate_triangles": 0,
+      "volume_mm3": 2369.4334459297243,
+      "volume_relative_error": 0.0,
+      "bounds_mm": [
+        [
+          8.0,
+          77.0,
+          0.0
+        ],
+        [
+          39.99983215332031,
+          116.0,
+          5.0
+        ]
+      ],
+      "size_mm": [
+        31.999832153320312,
+        39.0,
+        5.0
+      ],
+      "sha256": "6280bf64aa22e1bec55df4b9ad9e7353490e232d0d77676f470bfb985fa74db3",
+      "pass": true
+    },
+    {
+      "path": "stl/09_augers_and_small_parts/07_P03_후방축커버.stl",
+      "triangles": 9248,
+      "connected_shells": 1,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "winding_errors": 0,
+      "degenerate_triangles": 0,
+      "volume_mm3": 2369.433558010293,
+      "volume_relative_error": 0.0,
+      "bounds_mm": [
+        [
+          47.99983215332031,
+          77.0,
+          0.0
+        ],
+        [
+          79.99966430664062,
+          116.0,
+          5.0
+        ]
+      ],
+      "size_mm": [
+        31.999832153320312,
+        39.0,
+        5.0
+      ],
+      "sha256": "106edddef5442bd40dfc1d36ea4c929838d12ead04b585d804a6bd6cff06b4d4",
+      "pass": true
+    },
+    {
+      "path": "stl/09_augers_and_small_parts/08_P03_후방축커버.stl",
+      "triangles": 9248,
+      "connected_shells": 1,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "winding_errors": 0,
+      "degenerate_triangles": 0,
+      "volume_mm3": 2369.433451042393,
+      "volume_relative_error": 0.0,
+      "bounds_mm": [
+        [
+          127.99949645996094,
+          77.0,
+          0.0
+        ],
+        [
+          159.99932861328125,
+          116.0,
+          5.0
+        ]
+      ],
+      "size_mm": [
+        31.999832153320312,
+        39.0,
+        5.0
+      ],
+      "sha256": "93e4bdb360390d65092c06bdb0637b8a205a48f88cb9b30db5b0302cdc1b00ba",
+      "pass": true
+    },
+    {
+      "path": "stl/09_augers_and_small_parts/09_커플러_체결보정.stl",
+      "triangles": 21754,
+      "connected_shells": 1,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "winding_errors": 0,
+      "degenerate_triangles": 0,
+      "volume_mm3": 5050.665446062508,
+      "volume_relative_error": 0.0,
+      "bounds_mm": [
+        [
+          167.99932861328125,
+          77.0,
+          0.0
+        ],
+        [
+          190.99932861328125,
+          100.0,
+          14.75
+        ]
+      ],
+      "size_mm": [
+        23.0,
+        23.0,
+        14.75
+      ],
+      "sha256": "032123e11143d52d35c8b9eaba5aa3c49e369ad7a24ef2c5ab256995e93de223",
+      "pass": true
+    },
+    {
+      "path": "stl/09_augers_and_small_parts/10_커플러_체결보정.stl",
+      "triangles": 21754,
+      "connected_shells": 1,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "winding_errors": 0,
+      "degenerate_triangles": 0,
+      "volume_mm3": 5050.665921107389,
+      "volume_relative_error": 0.0,
+      "bounds_mm": [
+        [
+          198.99932861328125,
+          77.0,
+          0.0
+        ],
+        [
+          221.99932861328125,
+          100.0,
+          14.75
+        ]
+      ],
+      "size_mm": [
+        23.0,
+        23.0,
+        14.75
+      ],
+      "sha256": "e8f998697ed3efc29e189c8e6933579d54c8a8944ffd83a89c4307a676c3ae13",
+      "pass": true
+    },
+    {
+      "path": "stl/09_augers_and_small_parts/11_커플러_체결보정.stl",
+      "triangles": 21754,
+      "connected_shells": 1,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "winding_errors": 0,
+      "degenerate_triangles": 0,
+      "volume_mm3": 5050.665385842958,
+      "volume_relative_error": 0.0,
+      "bounds_mm": [
+        [
+          8.0,
+          124.0,
+          0.0
+        ],
+        [
+          31.0,
+          147.0,
+          14.75
+        ]
+      ],
+      "size_mm": [
+        23.0,
+        23.0,
+        14.75
+      ],
+      "sha256": "f907ff6b4cfea950c21b33f1175c255209062549c123da4789c5b27831caa2b8",
+      "pass": true
+    },
+    {
+      "path": "stl/09_augers_and_small_parts/12_커플러_체결보정.stl",
+      "triangles": 21754,
+      "connected_shells": 1,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "winding_errors": 0,
+      "degenerate_triangles": 0,
+      "volume_mm3": 5050.665495177828,
+      "volume_relative_error": 0.0,
+      "bounds_mm": [
+        [
+          39.0,
+          124.0,
+          0.0
+        ],
+        [
+          62.0,
+          147.0,
+          14.75
+        ]
+      ],
+      "size_mm": [
+        23.0,
+        23.0,
+        14.75
+      ],
+      "sha256": "1180cc91c38e33f798e379a7985f61edf65da47a3f5eea4ba1797f71fecffb3c",
+      "pass": true
+    },
+    {
+      "path": "stl/09_augers_and_small_parts/13_분말통개별뚜껑.stl",
+      "triangles": 92,
+      "connected_shells": 1,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "winding_errors": 0,
+      "degenerate_triangles": 0,
+      "volume_mm3": 8062.079350586981,
+      "volume_relative_error": 0.0,
+      "bounds_mm": [
+        [
+          8.0,
+          8.0,
+          0.0
+        ],
+        [
+          56.0,
+          69.0,
+          5.79998779296875
+        ]
+      ],
+      "size_mm": [
+        48.0,
+        61.0,
+        5.79998779296875
+      ],
+      "sha256": "92cd5c4e6da79f2de9bd190c80f194eb509343e348f3611a83bf837289c3be28",
+      "pass": true
+    },
+    {
+      "path": "stl/09_augers_and_small_parts/14_분말통개별뚜껑.stl",
+      "triangles": 92,
+      "connected_shells": 1,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "winding_errors": 0,
+      "degenerate_triangles": 0,
+      "volume_mm3": 8062.079350586981,
+      "volume_relative_error": 0.0,
+      "bounds_mm": [
+        [
+          64.0,
+          8.0,
+          0.0
+        ],
+        [
+          112.0,
+          69.0,
+          5.79998779296875
+        ]
+      ],
+      "size_mm": [
+        48.0,
+        61.0,
+        5.79998779296875
+      ],
+      "sha256": "ba75c57d5aee877fe8d9d568bc608fed891c4a4bc800984f0d9b73070cbffee0",
+      "pass": true
+    },
+    {
+      "path": "stl/09_augers_and_small_parts/15_분말통개별뚜껑.stl",
+      "triangles": 92,
+      "connected_shells": 1,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "winding_errors": 0,
+      "degenerate_triangles": 0,
+      "volume_mm3": 8062.079948728904,
+      "volume_relative_error": 0.0,
+      "bounds_mm": [
+        [
+          120.0,
+          8.0,
+          0.0
+        ],
+        [
+          168.0,
+          69.0,
+          5.79998779296875
+        ]
+      ],
+      "size_mm": [
+        48.0,
+        61.0,
+        5.79998779296875
+      ],
+      "sha256": "003621144993d78170c7c913e062103a3a3642775c86d9d6ea7f8ad966f829dc",
+      "pass": true
+    },
+    {
+      "path": "stl/09_augers_and_small_parts/16_분말통개별뚜껑.stl",
+      "triangles": 92,
+      "connected_shells": 1,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "winding_errors": 0,
+      "degenerate_triangles": 0,
+      "volume_mm3": 8062.080546870828,
+      "volume_relative_error": 0.0,
+      "bounds_mm": [
+        [
+          176.0,
+          8.0,
+          0.0
+        ],
+        [
+          224.0,
+          69.0,
+          5.79998779296875
+        ]
+      ],
+      "size_mm": [
+        48.0,
+        61.0,
+        5.79998779296875
+      ],
+      "sha256": "de3a645dafcd0a64b448520dd8af9e0ac608a0cd7faa448ed416bba50a9c844e",
+      "pass": true
+    },
+    {
+      "path": "stl/07_powder_hoppers/01_P01_분말통_뒤경사완화.stl",
+      "triangles": 85286,
+      "connected_shells": 1,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "winding_errors": 0,
+      "degenerate_triangles": 0,
+      "volume_mm3": 77376.4038626029,
+      "volume_relative_error": 0.0,
+      "bounds_mm": [
+        [
+          8.0,
+          8.0,
+          0.0
+        ],
+        [
+          68.0,
+          68.0,
+          120.14999389648438
+        ]
+      ],
+      "size_mm": [
+        60.0,
+        60.0,
+        120.14999389648438
+      ],
+      "sha256": "71dd6a40f574d72edb995f90aa20d729b369c57d5d0b864fb8f0f46e35eeb0cd",
+      "pass": true
+    },
+    {
+      "path": "stl/07_powder_hoppers/02_P01_분말통_뒤경사완화.stl",
+      "triangles": 85286,
+      "connected_shells": 1,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "winding_errors": 0,
+      "degenerate_triangles": 0,
+      "volume_mm3": 77376.40408244317,
+      "volume_relative_error": 0.0,
+      "bounds_mm": [
+        [
+          76.0,
+          8.0,
+          0.0
+        ],
+        [
+          136.0,
+          68.0,
+          120.14999389648438
+        ]
+      ],
+      "size_mm": [
+        60.0,
+        60.0,
+        120.14999389648438
+      ],
+      "sha256": "7dec8b96b3332fa8bc6c750789dc8b7ca646b70dc7eb7a87e78843fd14ede3a7",
+      "pass": true
+    },
+    {
+      "path": "stl/07_powder_hoppers/03_P01_분말통_뒤경사완화.stl",
+      "triangles": 85286,
+      "connected_shells": 1,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "winding_errors": 0,
+      "degenerate_triangles": 0,
+      "volume_mm3": 77376.40455046145,
+      "volume_relative_error": 0.0,
+      "bounds_mm": [
+        [
+          8.0,
+          76.0,
+          0.0
+        ],
+        [
+          68.0,
+          136.0,
+          120.14999389648438
+        ]
+      ],
+      "size_mm": [
+        60.0,
+        60.0,
+        120.14999389648438
+      ],
+      "sha256": "e39493798cc26d72249d520b0c6a7125090e923a213f3dd4b60e17a1f5968d77",
+      "pass": true
+    },
+    {
+      "path": "stl/07_powder_hoppers/04_P01_분말통_뒤경사완화.stl",
+      "triangles": 85286,
+      "connected_shells": 1,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "winding_errors": 0,
+      "degenerate_triangles": 0,
+      "volume_mm3": 77376.40383587372,
+      "volume_relative_error": 0.0,
+      "bounds_mm": [
+        [
+          76.0,
+          76.0,
+          0.0
+        ],
+        [
+          136.0,
+          136.0,
+          120.14999389648438
+        ]
+      ],
+      "size_mm": [
+        60.0,
+        60.0,
+        120.14999389648438
+      ],
+      "sha256": "f7b70448a9093624985640131f4a976e8e94fe0cfc5d506e825db78a2554ccf0",
+      "pass": true
+    },
+    {
+      "path": "stl/10_liquid_tanks/01_L01_왼쪽액체통_센서홈.stl",
+      "triangles": 13886,
+      "connected_shells": 1,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "winding_errors": 0,
+      "degenerate_triangles": 0,
+      "volume_mm3": 78828.1914263049,
+      "volume_relative_error": 0.0,
+      "bounds_mm": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          73.0,
+          73.5,
+          100.0
+        ]
+      ],
+      "size_mm": [
+        73.0,
+        73.5,
+        100.0
+      ],
+      "sha256": "8de47e05527501fd83b77abc9f3e4b4fec30e4f72672f5e345c85b658aa0767c",
+      "pass": true
+    },
+    {
+      "path": "stl/10_liquid_tanks/02_L02_오른쪽액체통_센서홈.stl",
+      "triangles": 13886,
+      "connected_shells": 1,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "winding_errors": 0,
+      "degenerate_triangles": 0,
+      "volume_mm3": 78828.1914269346,
+      "volume_relative_error": 0.0,
+      "bounds_mm": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          73.0,
+          73.5,
+          100.0
+        ]
+      ],
+      "size_mm": [
+        73.0,
+        73.5,
+        100.0
+      ],
+      "sha256": "25bba4c81d927cb1137618576668d2b2d93060ac50c50244e9c85b71af646436",
+      "pass": true
+    },
+    {
+      "path": "stl/02_common_lid/01_공통뚜껑_반겹침.stl",
+      "triangles": 35024,
+      "connected_shells": 1,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "winding_errors": 0,
+      "degenerate_triangles": 0,
+      "volume_mm3": 109805.70114740694,
+      "volume_relative_error": 0.0,
+      "bounds_mm": [
+        [
+          3.0,
+          41.5,
+          0.0
+        ],
+        [
+          253.0,
+          214.5,
+          52.80000305175781
+        ]
+      ],
+      "size_mm": [
+        250.0,
+        173.0,
+        52.80000305175781
+      ],
+      "sha256": "a7ce0d83f60bae0fbed79f4c76eb090aaa5442a2537cd36abe4dcb806b919819",
+      "pass": true
+    },
+    {
+      "path": "stl/03_rear_frame/02_뒤쪽뚜껑지지프레임_반겹침.stl",
+      "triangles": 108800,
+      "connected_shells": 1,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "winding_errors": 0,
+      "degenerate_triangles": 0,
+      "volume_mm3": 94011.58585697913,
+      "volume_relative_error": 0.0,
+      "bounds_mm": [
+        [
+          5.0,
+          5.0,
+          0.0
+        ],
+        [
+          251.0,
+          251.0,
+          20.403892517089844
+        ]
+      ],
+      "size_mm": [
+        246.0,
+        246.0,
+        20.403892517089844
+      ],
+      "sha256": "8ab169526277dd1de779d706a9bdc9fe05dbb023b8d842e95edbb23c8b56c68a",
+      "pass": true
+    }
+  ],
+  "full_package_sliced": false,
+  "physical_fit_tested_in_this_publication": false,
+  "leak_tested_in_this_publication": false
+}

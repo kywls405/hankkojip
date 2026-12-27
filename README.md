@@ -4,6 +4,8 @@
 
 **Mega 2560 구성:** P1~P4는 ULN2003으로, L1·L2는 릴레이로 구동합니다. Pi에는 USB로 연결하고, 공용 컵 받침대의 로드셀은 HX711을 통해 Mega에 연결합니다. HX711 배선과 실계량 보정은 [Mega 연동 안내](firmware/hankkojip_mega/README.md)를 따릅니다.
 
+**하드웨어 모델링:** [설계 개요와 최종 부품 변경](hardware/README.md) · [출력 STL 32개](hardware/stl/README.md) · [Fusion CAD](hardware/cad/README.md) · [출력·조립 안내](hardware/ASSEMBLY.md)
+
 
 
 https://github.com/user-attachments/assets/0fa847b0-221f-45d4-9706-4a0356dfb978
