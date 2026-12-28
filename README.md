@@ -1,16 +1,25 @@
 # 한꼬집 · 스마트 양념 스튜디오
 
-지능형 IoT 설계 8조의 스마트 양념 자동 계량 시스템을 위한 반응형 웹 앱입니다.
+분말 4종과 액체 2종을 한 컵에 계량하는 AI 기반 IoT 스마트 양념 시스템입니다. Raspberry Pi의 Flask 서버와 Arduino Mega 2560, 웹·Flutter 앱, 직접 설계·제작한 공급 기구를 연결합니다.
 
-**Mega 2560 구성:** P1~P4는 ULN2003으로, L1·L2는 릴레이로 구동합니다. Pi에는 USB로 연결하고, 공용 컵 받침대의 로드셀은 HX711을 통해 Mega에 연결합니다. HX711 배선과 실계량 보정은 [Mega 연동 안내](firmware/hankkojip_mega/README.md)를 따릅니다.
+[![최종 보고서에 수록한 한꼬집 완성품입니다](docs/images/prototype.webp)](docs/images/prototype.webp)
+
+*최종 보고서에 수록한 한꼬집 완성품입니다.*
+
+[Mega 펌웨어·배선](firmware/hankkojip_mega/README.md) · [기구 설계](hardware/README.md) · [모바일 앱](mobile/README.md) · [실행](#실행) · [검증](#검증)
+
+**Mega 2560 구성:** P1~P4는 ULN2003으로, L1·L2는 릴레이로 구동합니다. Pi에는 USB로 연결하고, 공용 컵 받침대의 로드셀은 Gravity KIT0176 계량 모듈과 I²C로 Mega에 연결합니다. HX711 배선과 실계량 보정은 [Mega 연동 안내](firmware/hankkojip_mega/README.md)를 따릅니다.
 
 **하드웨어 모델링:** [설계 개요와 최종 부품 변경](hardware/README.md) · [출력 STL 32개](hardware/stl/README.md) · [Fusion CAD](hardware/cad/README.md) · [출력·조립 안내](hardware/ASSEMBLY.md)
 
 
+[개발 시연 영상](https://github.com/user-attachments/assets/0fa847b0-221f-45d4-9706-4a0356dfb978)
 
-https://github.com/user-attachments/assets/0fa847b0-221f-45d4-9706-4a0356dfb978
 
+## 담당한 작업
 
+- Fusion 360으로 분말통·액체통·구동부 장착부·슈트·지지 프레임을 설계하고, 독립 분말 구동 구조로 재설계했습니다. 3D 프린팅과 조립에서 확인한 개선점을 반영했습니다.
+- 센서·모터·펌프 제어, 순차 계량과 Raspberry Pi–Arduino 통신·통합 작업을 담당했습니다.
 
 ## 현재 구현
 
@@ -80,6 +89,9 @@ AGENTS.md             프로젝트 개발 지침
 tests/                데모 API와 가상 Arduino 제조 테스트
 ```
 
+<details>
+<summary>API 계약과 계량 동작 상세</summary>
+
 ## API 계약
 
 요청·응답은 JSON입니다. 실패 응답은 `{"error": "설명"}` 형태입니다. 잘못된 입력은 400, 없는 자원은 404, 진행 중 작업 충돌은 409입니다.
@@ -135,6 +147,8 @@ UART 모드의 `/api/state`에서 `device.scale_raw`는 보정용 로드셀 원�
 
 배합 입력 범위는 인분 1~20, 재료별 0.2~100g, 총 300g 이하입니다. UART 모드에서는 Arduino가 보고한 중량 한계와 보정된 액체 수위를 추가로 확인합니다. 데모는 재료별 2.5초 동안 모의 배출한 뒤 3초를 기다립니다. 서버는 **단일 프로세스**에서 실행합니다.
 
+</details>
+
 ## 검증
 
 ```sh
@@ -162,6 +176,9 @@ node --input-type=module --check < static/app.js
 즐겨찾기 전용 API는 슬롯이 바뀐 과거 레시피에도 사용할 수 있으며 저장된 배합은 변경하지 않습니다. 배합 수정·제조 시에는 현재 슬롯과의 일치를 계속 검증합니다. 웹 내 레시피의 별 버튼으로 등록·해제하고, `즐겨찾기만 보기` 버튼으로 목록을 필터링합니다.
 
 
+<details>
+<summary>AI API 설정과 응답 계약</summary>
+
 ## AI API 설정
 
 추가 의존성은 공식 Python `openai` SDK와 `.env` 로딩용 `python-dotenv`입니다. 서버와 같은 Python 환경에서 설치하세요.
@@ -187,3 +204,5 @@ node --input-type=module --check < static/app.js
 - 공식 문서: [Structured Outputs](https://developers.openai.com/api/docs/guides/structured-outputs), [인증](https://developers.openai.com/api/reference/overview).
 
 검증: `python -m unittest discover -s tests -v`는 외부 API를 모의 응답으로 대체합니다. 실제 키로 응답 품질·계정 접근·요금 설정을 확인하는 통합 시험은 별도입니다.
+
+</details>
